@@ -1,0 +1,12 @@
+{
+  "farm_name": "Green Valley Demo Farm",
+  "crop": "tomato",
+  "growth_stage": "flowering",
+  "temperature_c": 34.5,
+  "humidity_percent": 82,
+  "soil_moisture_percent": 22,
+  "leaf_spots": true,
+  "pest_count": 18,
+  "market_price_per_kg": 5.8,
+  "expected_yield_kg": 1800
+}
